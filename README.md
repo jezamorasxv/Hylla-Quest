@@ -1,2 +1,23 @@
-# Hylla-Quest
-Embark on Hylla's Quest: Shadows of the Forest, an enchanting 2D adventure. Control Hylla, a fiery witch on a mission to tame a dangerous realm. Heed the warnings of wise wizards, forge paths through thickets, and unleash powerful magic to defeat the dark forces hidden deep within this enchanted world.
+# Hylla's Quest
+
+![Game Screenshot](image.png)
+
+This is the full version of my 2D game made in Unity.
+
+## How to Run this Unity Game
+
+### 1. Clone the Repository
+To download the game files, open your terminal or command prompt and run this command:
+
+`git clone https://github.com/Princejaphet07/Hyllas-Quest.git`
+
+### 2. Open the Project in Unity
+- Open **Unity Hub**.
+- Click **Open**.
+- Locate and select the cloned folder.
+- **Note:** Unity will automatically import all assets the first time you open the project. Please wait a moment for the loading to finish.
+
+### 3. Open the Main Scene and Run the Game
+- Inside Unity, navigate to the **Assets > Scenes** folder.
+- Double-click the Main Menu or Main Scene.
+- Click the **Play button (▶)** at the top to start playing!
